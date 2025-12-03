@@ -1,6 +1,6 @@
 # frontend-libraries
 
-Common Libraries used in Entando frontend applications.
+Common Libraries used in Villanova frontend applications.
 
 ## Setup
 
@@ -35,9 +35,9 @@ command used to publish on `npm` the latest versions of the libraries
 - `utils`: common utilities
 - `apimanager`: used to handle api calls
 - `ddtable`: table with draggable rows
-- `menu`: core menu elements used across Entando applications
+- `menu`: core menu elements used across Villanova applications
 - `messages`: states used to manage toasts and errors
-- `pages`: common pages used across Entando applications
+- `pages`: common pages used across Villanova applications
 - `pagetreeselector`: table based view of pages that lets user to select from
 - `mfecommunication`: communication management mechanism for multiple mfes among each other on the same page
 
